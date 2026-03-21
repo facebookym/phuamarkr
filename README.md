@@ -35,7 +35,7 @@ and vector databases.
 | Project | Description | Stack |
 |---|---|---|
 | [🔗 ETL + AI Pipeline](https://github.com/facebookym/news-sentiment-ai-pipeline) | Pulls public API data, enriches with LLM, stores structured output | Python, OpenAI API, SQLite |
-| [🔗 RAG Chat App](#) | Ask questions over a document using embeddings + LLM | LangChain, ChromaDB, Python |
+| [🔗 RAG Chat App](https://github.com/facebookym/rag-news-chat) | Ask questions over a document using embeddings + LLM | LangChain, ChromaDB, Python |
 | [🔗 Medallion Pipeline](#) | Bronze–Silver–Gold pipeline on public dataset | Databricks, PySpark, Delta Lake |
 
 ---
